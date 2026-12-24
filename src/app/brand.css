@@ -1,0 +1,54 @@
+:root {
+  --navy: #202020;
+  --deep: #191919;
+  --gold: #cf1018;
+  --ink: #202020;
+  --muted: #6d6d6d;
+  --line: #e7e5e5;
+  --paper: #f7f6f6;
+}
+
+a:focus-visible { outline-color: #cf1018; }
+.topbar { background: #202020; color: #efefef; }
+.topbar svg { color: #f05256; }
+.brand-mark { color: #cd1119; font-family: var(--sans); font-size: 37px; font-style: italic; font-weight: 700; }
+.brand-mark span { color: #242424; }
+.brand-name { color: #242424; }
+.brand-name strong { color: #c90d16; }
+.navigation a:hover, .footer-main a:hover { color: #c90d16; }
+.header-contact { border-color: #dedede; }
+.header-contact svg:first-child { color: #c90d16; }
+.hero { background-image: linear-gradient(90deg, rgba(20,20,20,.94) 0%, rgba(20,20,20,.8) 43%, rgba(20,20,20,.24) 100%), url('/images/hardware.jpg'); }
+.hero-label { color: #ffc2c2; }
+.hero-label span { background: #e83339; }
+.hero h1 em { color: #ffb6b8; }
+.button-gold { background: #c90d16; color: #fff; }
+.button-gold:hover { background: #a90a12; }
+.trust-inner svg, .eyebrow span { color: #c90d16; }
+.eyebrow { color: #747474; }
+.category-content p { color: #ffc4c4; }
+.about-band { background: #f2f1f0; }
+.about-inner h2 em { color: #a51d24; }
+.about-copy p { color: #666; }
+.about-watermark { color: rgba(32,32,32,.045); }
+.empty-collection { background: #f6f5f4; color: #a92a30; }
+.empty-collection h3 { color: #303030; }
+.empty-collection p { color: #6e6e6e; }
+.empty-collection a, .product-link { color: #ad1018; }
+.product-category { color: #aa1920; }
+.delivery { background: #f0e2e1; }
+.delivery-icon { border-color: #c99e9d; color: #a61920; }
+.delivery .eyebrow { color: #9c292d; }
+.delivery p:last-child { color: #6f5b5b; }
+.delivery .button-light { color: #a5141b; }
+footer { background: #202020; color: #dedede; }
+.footer-main h3 { color: #f39093; }
+.footer-main p { color: #bfbfbf; }
+.footer-bottom { border-color: #484848; color: #bcbcbc; }
+.brand-footer .brand-mark { color: #ff6c70; }
+.brand-footer .brand-mark span, .brand-footer .brand-name { color: #fff; }
+.brand-footer .brand-name strong { color: #ff8a8d; }
+
+@media (max-width: 650px) {
+  .brand-mark { font-size: 32px; }
+}
