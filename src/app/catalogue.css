@@ -39,7 +39,7 @@
 .category-filter-button:focus-visible { outline: 3px solid #a5141b; outline-offset: 2px; }
 .clear-search { display: grid; place-items: center; border: 0; background: transparent; color: #555; padding: 6px; cursor: pointer; }
 .clear-search:focus-visible, .pagination button:focus-visible { outline: 2px solid #a5141b; outline-offset: 3px; }
-.catalogue-card { position: relative; overflow: hidden; border-color: #e6e3e1; animation: card-appear .45s ease backwards; transition: box-shadow .3s ease, border-color .3s ease; }
+.catalogue-card { position: relative; overflow: hidden; border-color: #e6e3e1; cursor: pointer; animation: card-appear .45s ease backwards; transition: box-shadow .3s ease, border-color .3s ease; }
 .catalogue-card:nth-child(2n) { animation-delay: .04s; }
 .catalogue-card:nth-child(3n) { animation-delay: .08s; }
 .catalogue-card:focus-visible { outline: 3px solid #a5141b; outline-offset: 4px; }
@@ -56,6 +56,7 @@
 .catalogue-card .product-description { color: #414141; font-size: 14px; line-height: 1.7; margin: 0 0 12px; overflow-wrap: anywhere; white-space: pre-line; }
 .catalogue-card .specifications { color: #626262; font-size: 14px; line-height: 1.65; margin: 0; overflow-wrap: anywhere; }
 .catalogue-card .product-price { color: #a5141b; margin: 16px 0 0; font-size: 15px; }
+.product-details-link { display: inline-flex; align-items: center; gap: 8px; margin-top: 16px; color: #a5141b; font-size: 13px; font-weight: 700; }
 .catalogue-empty { padding: 64px 24px; text-align: center; background: #fff; border: 1px solid #e8e5e3; color: #6c6c6c; }
 .catalogue-empty svg { color: #a5141b; }
 .catalogue-empty h2 { color: #262626; font: 400 25px var(--serif); margin: 12px 0 8px; }

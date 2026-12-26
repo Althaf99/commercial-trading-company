@@ -84,6 +84,7 @@ export default function CatalogueGrid({ products }: { products: Product[] }) {
                 <h2>{product.name}</h2>
                 {(!product.sizes || product.sizes.length === 0) && product.price && <p className="product-price">LKR {product.price} /-</p>}
                 {product.sizes?.length === 1 && <p className="product-price">LKR {product.sizes[0].price} /-</p>}
+                <span className="product-details-link">View details <ArrowRight size={16} aria-hidden="true" /></span>
               </div>
             </article>
           ))}
