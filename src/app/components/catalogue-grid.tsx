@@ -82,8 +82,6 @@ export default function CatalogueGrid({ products }: { products: Product[] }) {
               <div className="product-image"><Image src={product.image} alt={product.name} width={600} height={600} /></div>
               <div className="product-info">
                 <h2>{product.name}</h2>
-                {product.description && <p className="product-description">{product.description}</p>}
-                {product.specifications && <p className="specifications">{product.specifications}</p>}
                 {(!product.sizes || product.sizes.length === 0) && product.price && <p className="product-price">LKR {product.price} /-</p>}
                 {product.sizes?.length === 1 && <p className="product-price">LKR {product.sizes[0].price} /-</p>}
               </div>

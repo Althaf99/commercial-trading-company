@@ -59,7 +59,7 @@ footer { background: #202020; color: #dedede; }
 @media (max-width: 650px) {
   .brand-mark { font-size: 32px; }
 }.brand-logo { display: block; object-fit: contain; }
-.brand-logo-header { width: 150px; height: 250px; }
+.brand-logo-header { width: 150px; height: 70px; }
 .brand-logo-footer { width: 230px; height: 154px; }
 .brand-footer { display: inline-flex; background: #fff; border-radius: 2px; padding: 6px 10px; }
 @media (max-width: 650px) {
