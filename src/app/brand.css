@@ -18,7 +18,7 @@ a:focus-visible { outline-color: #cf1018; }
 .navigation a:hover, .footer-main a:hover { color: #c90d16; }
 .header-contact { border-color: #dedede; }
 .header-contact svg:first-child { color: #c90d16; }
-.hero { background-image: linear-gradient(90deg, rgba(255,255,255,.97) 0%, rgba(255,255,255,.9) 42%, rgba(255,255,255,.12) 100%), url('/images/hardware-light.jpg'); color: #202020; }
+.hero { background-image: linear-gradient(90deg, rgba(255,255,255,.97) 0%, rgba(255,255,255,.9) 42%, rgba(255,255,255,.12) 100%), url('/images/hardware.jpg'); color: #202020; }
 .hero-label { color: #a5141b; }
 .hero-label span { background: #e83339; }
 .hero h1 em { color: #a5141b; }
@@ -28,7 +28,7 @@ a:focus-visible { outline-color: #cf1018; }
 .button-gold:hover { background: #a90a12; }
 .trust-inner svg, .eyebrow span { color: #c90d16; }
 .eyebrow { color: #747474; }
-.category-hardware { background-image: url('/images/hardware-light.jpg'); }
+.category-hardware { background-image: url('/images/hardware.jpg'); }
 .category-shade { background: linear-gradient(180deg, rgba(255,255,255,.45), rgba(255,255,255,.15) 35%, rgba(255,255,255,.94)); }
 .category-card:hover .category-shade { background: linear-gradient(180deg, rgba(255,255,255,.55), rgba(255,255,255,.24) 35%, rgba(255,255,255,.97)); }
 .category-card, .category-top { color: #242424; }
@@ -58,4 +58,11 @@ footer { background: #202020; color: #dedede; }
 
 @media (max-width: 650px) {
   .brand-mark { font-size: 32px; }
+}.brand-logo { display: block; object-fit: contain; }
+.brand-logo-header { width: 150px; height: 250px; }
+.brand-logo-footer { width: 230px; height: 154px; }
+.brand-footer { display: inline-flex; background: #fff; border-radius: 2px; padding: 6px 10px; }
+@media (max-width: 650px) {
+  .brand-logo-header { width: 148px; height: 59px; }
+  .brand-logo-footer { width: 205px; height: 137px; }
 }

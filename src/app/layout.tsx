@@ -4,8 +4,8 @@ import "./brand.css";
 import "./catalogue.css";
 
 export const metadata: Metadata = {
-  title: "Commercial Trading | Hardware in Sri Lanka",
-  description: "Explore hardware items from Commercial Trading, a wholesale trading and distribution company in Kurunegala, Sri Lanka.",
+  title: "Commercial Trading | Wholesale Hardware Supplier in Sri Lanka",
+  description: "Commercial Trading is a trusted wholesale hardware supplier serving more than 1,200 customers across Sri Lanka.",
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
