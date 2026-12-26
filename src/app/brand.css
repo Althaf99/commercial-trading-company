@@ -18,15 +18,22 @@ a:focus-visible { outline-color: #cf1018; }
 .navigation a:hover, .footer-main a:hover { color: #c90d16; }
 .header-contact { border-color: #dedede; }
 .header-contact svg:first-child { color: #c90d16; }
-.hero { background-image: linear-gradient(90deg, rgba(20,20,20,.94) 0%, rgba(20,20,20,.8) 43%, rgba(20,20,20,.24) 100%), url('/images/hardware.jpg'); }
-.hero-label { color: #ffc2c2; }
+.hero { background-image: linear-gradient(90deg, rgba(255,255,255,.97) 0%, rgba(255,255,255,.9) 42%, rgba(255,255,255,.12) 100%), url('/images/hardware-light.jpg'); color: #202020; }
+.hero-label { color: #a5141b; }
 .hero-label span { background: #e83339; }
-.hero h1 em { color: #ffb6b8; }
+.hero h1 em { color: #a5141b; }
+.hero-copy { color: #505050; }
+.hero-bottom { color: #555; }
 .button-gold { background: #c90d16; color: #fff; }
 .button-gold:hover { background: #a90a12; }
 .trust-inner svg, .eyebrow span { color: #c90d16; }
 .eyebrow { color: #747474; }
-.category-content p { color: #ffc4c4; }
+.category-hardware { background-image: url('/images/hardware-light.jpg'); }
+.category-shade { background: linear-gradient(180deg, rgba(255,255,255,.45), rgba(255,255,255,.15) 35%, rgba(255,255,255,.94)); }
+.category-card:hover .category-shade { background: linear-gradient(180deg, rgba(255,255,255,.55), rgba(255,255,255,.24) 35%, rgba(255,255,255,.97)); }
+.category-card, .category-top { color: #242424; }
+.category-content p { color: #a5141b; }
+.category-content > span { border-color: #777; }
 .about-band { background: #f2f1f0; }
 .about-inner h2 em { color: #a51d24; }
 .about-copy p { color: #666; }

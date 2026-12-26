@@ -1,0 +1,19 @@
+import Link from "next/link";
+import { ArrowUpRight, MapPin, MessageCircle, Phone, Truck } from "lucide-react";
+
+const whatsapp = "https://wa.me/94777395858";
+
+export function SiteHeader() {
+  return <>
+    <div className="topbar"><div className="container topbar-inner"><span><MapPin size={13} /> KURUNEGALA, SRI LANKA</span><span className="topbar-right"><Truck size={15} /> ISLANDWIDE DELIVERY AVAILABLE</span><a href="tel:+94372220858"><Phone size={13} /> 037 222 0858</a></div></div>
+    <header className="header"><div className="container header-inner">
+      <Link className="brand" href="/" aria-label="Commercial Trading home"><span className="brand-mark">CTC<span>.</span></span><span className="brand-name">COMMERCIAL<br /><strong>TRADING</strong></span></Link>
+      <nav className="navigation" aria-label="Main navigation"><Link href="/">Home</Link><Link href="/hardware">Hardware</Link><Link href="/#about">About us</Link><a href="#contact">Contact</a></nav>
+      <a className="header-contact" href={whatsapp} target="_blank" rel="noreferrer"><MessageCircle size={17} /> <span>Let&apos;s talk</span> <ArrowUpRight size={15} /></a>
+    </div></header>
+  </>;
+}
+
+export function SiteFooter() {
+  return <footer id="contact"><div className="container"><div className="footer-main"><div className="footer-brand"><Link className="brand brand-footer" href="/"><span className="brand-mark">CTC<span>.</span></span><span className="brand-name">COMMERCIAL<br /><strong>TRADING</strong></span></Link><p>Your partner in wholesale trading and distribution, from Kurunegala to the rest of Sri Lanka.</p></div><div><h3>EXPLORE</h3><Link href="/#collections">Our collections</Link><Link href="/hardware">Hardware items</Link><Link href="/#about">About us</Link></div><div><h3>VISIT US</h3><p>137 Main Street,<br />Kurunegala, Sri Lanka</p><p>Islandwide delivery available</p></div><div><h3>GET IN TOUCH</h3><a href="tel:+94372220858">037 222 0858</a><a href={whatsapp} target="_blank" rel="noreferrer">0777 395 858 <ArrowUpRight size={13} /></a><a className="footer-whatsapp" href={whatsapp} target="_blank" rel="noreferrer"><MessageCircle size={16} /> Message us on WhatsApp</a></div></div><div className="footer-bottom"><span>© {new Date().getFullYear()} COMMERCIAL TRADING. ALL RIGHTS RESERVED.</span><a href="#top">BACK TO TOP ↑</a></div></div></footer>;
+}

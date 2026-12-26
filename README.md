@@ -36,6 +36,11 @@ Only add actual company products and photographs you have permission to publish.
     "name": "Your product name",
     "category": "Hardware Items",
     "image": "/products/your-photo.jpg",
+    "description": "Your actual product description",
+    "sizes": [
+      { "size": "Size name", "price": "Actual price" },
+      { "size": "Another size name", "price": "Actual price" }
+    ],
     "specifications": "Your actual specifications",
     "price": "Your actual price",
     "featured": true
@@ -43,8 +48,8 @@ Only add actual company products and photographs you have permission to publish.
 ]
 ```
 
-4. Use either `Hardware Items` or `Ceramic Items` as the category. Each lowercase, hyphenated `id` must be unique and should remain unchanged. `specifications`, `price`, and `featured` are optional; omit them if not applicable. A comma must separate entries, but must not follow the final entry.
-5. Commit the photo and data changes to a branch and merge them together into the publishing branch, so the build never refers to a photo that has not been uploaded. Review the hosting provider's build status. Once its build succeeds, check the new product and its WhatsApp enquiry on the live site.
+4. Use `Hardware Items` as the category. Each lowercase, hyphenated `id` must be unique and should remain unchanged. `description`, `specifications`, `price`, `sizes`, and `featured` are optional; omit them if not applicable. A comma must separate entries, but must not follow the final entry. Use `sizes` when a product has two or more actual size options. Each size needs a `size` name and a `price`; products with `sizes` do not show one card-level price. The popup shows the available size-price table.
+5. Commit the photo and data changes to a branch and merge them together into the publishing branch, so the build never refers to a photo that has not been uploaded. Review the hosting provider's build status. Once its build succeeds, check the product on the Hardware page. Visitors can search the collection and browse additional pages of products.
 
 To remove a product, remove its entry and publish again. Keep copies of the repository, photos and product data. Use Git history to restore earlier versions if necessary; GitHub and the deployed site are not substitutes for independent backups. Do not put passwords or other sensitive information in the repository.
 
@@ -52,6 +57,6 @@ To remove a product, remove its entry and publish again. Keep copies of the repo
 
 The output can be hosted on a static hosting provider of your choice. Connect the GitHub repository and configure `npm run build` as the build command and `out` as the output directory. Set the Node.js version to a version supported by the installed Next.js release (Node.js 20.9 or later). Configure a custom domain and HTTPS through the chosen provider. Verify its current commercial-use terms, build quotas and pricing before publishing. The repository and provider have not yet been connected by this project.
 
-The category photographs are illustrative Unsplash images, not product photos. Replace them with approved company imagery when available. No social links are shown until official profile URLs are supplied.
+The category photographs are illustrative images from Pexels and Unsplash, not product photos. Replace them with approved company imagery when available. No social links are shown until official profile URLs are supplied.
 
 Adding a cart or order processing later will require additional backend services, security and a separate design.
