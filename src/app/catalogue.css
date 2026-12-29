@@ -14,7 +14,7 @@
   padding: 32px 0 62px;
   border-bottom: 4px solid #c90d16;
   color: #202020;
-  background: linear-gradient(90deg, rgba(255, 255, 255, .97) 0%, rgba(255, 255, 255, .9) 40%, rgba(255, 255, 255, .15) 100%), url('/images/hardware.jpg') center / cover;
+  background: linear-gradient(90deg, rgba(255, 255, 255, .97) 0%, rgba(255, 255, 255, .9) 40%, rgba(255, 255, 255, .15) 100%), url('/images/hardware.webp') center / cover;
 }
 .breadcrumbs { display: flex; gap: 12px; align-items: center; margin-bottom: 48px; color: #555; font-size: 12px; }
 .breadcrumbs a:hover { color: #a5141b; text-decoration: underline; }
@@ -56,7 +56,7 @@
 .catalogue-card .product-description { color: #414141; font-size: 14px; line-height: 1.7; margin: 0 0 12px; overflow-wrap: anywhere; white-space: pre-line; }
 .catalogue-card .specifications { color: #626262; font-size: 14px; line-height: 1.65; margin: 0; overflow-wrap: anywhere; }
 .catalogue-card .product-price { color: #a5141b; margin: 16px 0 0; font-size: 15px; }
-.product-details-link { display: inline-flex; align-items: center; gap: 8px; margin-top: 16px; color: #a5141b; font-size: 13px; font-weight: 700; }
+.product-details-link { display: inline-flex; align-items: center; gap: 8px; margin-top: 16px; border: 0; background: transparent; padding: 0; color: #a5141b; font: 700 13px var(--sans); cursor: pointer; }
 .catalogue-empty { padding: 64px 24px; text-align: center; background: #fff; border: 1px solid #e8e5e3; color: #6c6c6c; }
 .catalogue-empty svg { color: #a5141b; }
 .catalogue-empty h2 { color: #262626; font: 400 25px var(--serif); margin: 12px 0 8px; }

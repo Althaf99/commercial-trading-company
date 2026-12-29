@@ -1,14 +1,20 @@
- [
+[
   {
     "id": "id01",
     "name": "Acrylic Tape High Power",
     "category": "Tapes & Adhesives",
-    "image": "/products/acrylic-tape.png",
+    "image": "/products/1.webp",
     "description": "High-strength double-sided acrylic mounting tape suitable for heavy-duty bonding.",
     "specifications": "Weather-resistant, strong adhesive grip",
     "sizes": [
-      {"size": "3M", "price": "425.00"},
-      {"size": "5M", "price": "725.00"}
+      {
+        "size": "3M",
+        "price": "425.00"
+      },
+      {
+        "size": "5M",
+        "price": "725.00"
+      }
     ],
     "featured": true
   },
@@ -16,11 +22,14 @@
     "id": "id02",
     "name": "Allen Key Set Large",
     "category": "Hand Tools",
-    "image": "/products/allen-key.png",
+    "image": "/products/2.webp",
     "description": "Durable 9-piece hex key set for fastening and loosening hexagonal socket screws.",
     "specifications": "Hardened steel, corrosion-resistant finish",
     "sizes": [
-      {"size": "09 PCS", "price": "375.00"}
+      {
+        "size": "09 PCS",
+        "price": "375.00"
+      }
     ],
     "featured": true
   },
@@ -28,12 +37,18 @@
     "id": "id03",
     "name": "Aluminium Level Magnet Heavy",
     "category": "Measuring & Layout Tools",
-    "image": "/products/aluminium-level-heavy.png",
+    "image": "/products/3.webp",
     "description": "Heavy-duty magnetic aluminium spirit level for accurate horizontal and vertical alignment.",
     "specifications": "Shockproof vials, built-in magnetic base",
     "sizes": [
-      {"size": "12\"", "price": "1020.00"},
-      {"size": "24\"", "price": "1250.00"}
+      {
+        "size": "12\"",
+        "price": "1020.00"
+      },
+      {
+        "size": "24\"",
+        "price": "1250.00"
+      }
     ],
     "featured": true
   },
@@ -41,12 +56,18 @@
     "id": "id04",
     "name": "Aluminium Level Magnet Red",
     "category": "Measuring & Layout Tools",
-    "image": "/products/aluminium-level-red.png",
+    "image": "/products/4.webp",
     "description": "Lightweight red magnetic aluminium spirit level for everyday construction and DIY use.",
     "specifications": "Aluminium frame, magnetic edge",
     "sizes": [
-      {"size": "12\"", "price": "630.00"},
-      {"size": "24\"", "price": "795.00"}
+      {
+        "size": "12\"",
+        "price": "630.00"
+      },
+      {
+        "size": "24\"",
+        "price": "795.00"
+      }
     ],
     "featured": true
   },
@@ -54,14 +75,26 @@
     "id": "id05",
     "name": "Amana Sheet Screw",
     "category": "Fasteners & Screws",
-    "image": "/products/amana-sheet-screw.png",
+    "image": "/products/5.webp",
     "description": "Self-drilling roofing and sheet screws designed for secure Amana sheet installation.",
     "specifications": "Corrosion-resistant coating, hex head",
     "sizes": [
-      {"size": "1\"", "price": "3500.00"},
-      {"size": "1.5\"", "price": "3675.00"},
-      {"size": "2\" (Yalida)", "price": "2850.00"},
-      {"size": "2 1/2\"", "price": "3025.00"}
+      {
+        "size": "1\"",
+        "price": "3500.00"
+      },
+      {
+        "size": "1.5\"",
+        "price": "3675.00"
+      },
+      {
+        "size": "2\" (Yalida)",
+        "price": "2850.00"
+      },
+      {
+        "size": "2 1/2\"",
+        "price": "3025.00"
+      }
     ],
     "featured": true
   },
@@ -69,11 +102,14 @@
     "id": "id06",
     "name": "Amana Wood Screw",
     "category": "Fasteners & Screws",
-    "image": "/products/amana-wood-screw.png",
+    "image": "/products/6.webp",
     "description": "Long roofing screw designed for fixing Amana sheets onto wooden frames.",
     "specifications": "Sharp wood thread, rust-resistant finish",
     "sizes": [
-      {"size": "3 1/2\"", "price": "2850.00"}
+      {
+        "size": "3 1/2\"",
+        "price": "2850.00"
+      }
     ],
     "featured": true
   },
@@ -81,14 +117,26 @@
     "id": "id07",
     "name": "Anchor Bolt",
     "category": "Fasteners & Screws",
-    "image": "/products/anchor-bolt.png",
+    "image": "/products/7.webp",
     "description": "Heavy-duty expansion anchor bolt for securing fixtures into concrete and masonry.",
     "specifications": "Zinc-plated steel, high pull-out strength",
     "sizes": [
-      {"size": "1/4\"", "price": "12.50"},
-      {"size": "5/16\"", "price": "20.00"},
-      {"size": "3/8\"", "price": "34.00"},
-      {"size": "1/2\"", "price": "80.00"}
+      {
+        "size": "1/4\"",
+        "price": "12.50"
+      },
+      {
+        "size": "5/16\"",
+        "price": "20.00"
+      },
+      {
+        "size": "3/8\"",
+        "price": "34.00"
+      },
+      {
+        "size": "1/2\"",
+        "price": "80.00"
+      }
     ],
     "featured": true
   },
@@ -96,11 +144,2173 @@
     "id": "id08",
     "name": "Anti Slip Tape",
     "category": "Tapes & Adhesives",
-    "image": "/products/anti-slip-tape.png",
+    "image": "/products/8.webp",
     "description": "High-traction safety tape to prevent slips and falls on stairs, ramps, and floors.",
     "specifications": "Abrasive grit surface, strong adhesive backing",
     "sizes": [
-      {"size": "Standard", "price": "1070.00"}
+      {
+        "size": "Standard",
+        "price": "1070.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id09",
+    "name": "Araldite V-Tech Epoxy",
+    "category": "Tapes & Adhesives",
+    "image": "/products/9.webp",
+    "description": "Two-part epoxy adhesive for strong, permanent bonding of metal, ceramic, wood, and glass.",
+    "specifications": "High-strength bond, chemical and water resistant",
+    "sizes": [
+      {
+        "size": "14G",
+        "price": "245.00"
+      },
+      {
+        "size": "20G",
+        "price": "275.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id10",
+    "name": "Ball Cock",
+    "category": "Plumbing & Valves",
+    "image": "/products/10.webp",
+    "description": "Reliable float valve assembly for automatic water level control in tanks and cisterns.",
+    "specifications": "Corrosion-resistant body, smooth shut-off",
+    "sizes": [
+      {
+        "size": "1/2\"",
+        "price": "725.00"
+      },
+      {
+        "size": "1\"",
+        "price": "1850.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id11",
+    "name": "Ball Valve (PVC)",
+    "category": "Plumbing & Valves",
+    "image": "/products/11.webp",
+    "description": "Lightweight PVC shut-off ball valve for water supply and irrigation lines.",
+    "specifications": "Corrosion-proof PVC, quarter-turn lever",
+    "sizes": [
+      {
+        "size": "1/2\"",
+        "price": "135.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id12",
+    "name": "Bird Lock Handle",
+    "category": "Locks & Security",
+    "image": "/products/12.webp",
+    "description": "Replacement handle for bird-style window and door locks.",
+    "specifications": "Durable metal construction, easy mounting",
+    "sizes": [
+      {
+        "size": "Light",
+        "price": "270.00"
+      },
+      {
+        "size": "Heavy",
+        "price": "300.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id13",
+    "name": "Bird Lock",
+    "category": "Locks & Security",
+    "image": "/products/13.webp",
+    "description": "Compact and sturdy lock designed for secure fastening of doors and windows.",
+    "specifications": "Solid metal housing, smooth locking action",
+    "sizes": [
+      {
+        "size": "No.01",
+        "price": "1575.00"
+      },
+      {
+        "size": "No.02",
+        "price": "1150.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id14",
+    "name": "Cable Tie (White)",
+    "category": "Electrical & Fastening",
+    "image": "/products/14.webp",
+    "description": "Self-locking nylon cable ties for neat bundling and organizing of wires and cables.",
+    "specifications": "Durable nylon material, secure ratchet lock",
+    "sizes": [
+      {
+        "size": "2.5x100 4\"",
+        "price": "85.00"
+      },
+      {
+        "size": "3.6x150 6\"",
+        "price": "135.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id15",
+    "name": "Cable Tie (Black)",
+    "category": "Electrical & Fastening",
+    "image": "/products/15.webp",
+    "description": "UV-resistant black nylon cable ties suitable for indoor and outdoor wire management.",
+    "specifications": "High tensile strength nylon, self-locking",
+    "sizes": [
+      {
+        "size": "2.5x100 4\"",
+        "price": "55.00"
+      },
+      {
+        "size": "3.6x150 6\"",
+        "price": "75.00"
+      },
+      {
+        "size": "3.8x200mm 8\"",
+        "price": "155.00"
+      },
+      {
+        "size": "3.8x250mm 10\"",
+        "price": "265.00"
+      },
+      {
+        "size": "3.8x200mm 12\"",
+        "price": "300.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id16",
+    "name": "Card Pad Lock",
+    "category": "Locks & Security",
+    "image": "/products/16.webp",
+    "description": "Sturdy padlock supplied on retail card packaging for gates, shutters, and storage.",
+    "specifications": "Hardened shackle, anti-rust body",
+    "sizes": [
+      {
+        "size": "Standard",
+        "price": "1512.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id17",
+    "name": "Chint Trap",
+    "category": "Hardware Items",
+    "image": "/products/17.webp",
+    "description": "Practical pest control trap for household and commercial use.",
+    "specifications": "Reusable mechanism, compact design",
+    "sizes": [
+      {
+        "size": "Standard",
+        "price": "95.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id18",
+    "name": "Claw Hammer R/G",
+    "category": "Hand Tools",
+    "image": "/products/18.webp",
+    "description": "Forged steel claw hammer with rubber grip handle for driving and pulling nails.",
+    "specifications": "Anti-slip rubber grip, balanced steel head",
+    "sizes": [
+      {
+        "size": "0.25 kg",
+        "price": "430.00"
+      },
+      {
+        "size": "0.5 kg",
+        "price": "575.00"
+      },
+      {
+        "size": "0.75 kg",
+        "price": "685.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id19",
+    "name": "Clear Tape",
+    "category": "Tapes & Adhesives",
+    "image": "/products/19.webp",
+    "description": "Transparent packaging tape with strong adhesion for sealing boxes and parcels.",
+    "specifications": "Tear-resistant film, long-lasting stickiness",
+    "sizes": [
+      {
+        "size": "2\"",
+        "price": "90.00"
+      },
+      {
+        "size": "2\" Jumbo 80Y",
+        "price": "195.00"
+      },
+      {
+        "size": "2\" Jumbo 300MTR",
+        "price": "590.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id20",
+    "name": "Cold Chisel R/G Flat",
+    "category": "Hand Tools",
+    "image": "/products/20.webp",
+    "description": "Flat-edge cold chisel with rubber hand guard for cutting and shaping masonry or metal.",
+    "specifications": "Hardened steel blade, protective rubber grip",
+    "sizes": [
+      {
+        "size": "10\"",
+        "price": "490.00"
+      },
+      {
+        "size": "12\"",
+        "price": "525.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id21",
+    "name": "Cold Chisel R/G Point",
+    "category": "Hand Tools",
+    "image": "/products/21.webp",
+    "description": "Pointed cold chisel with rubber grip for chipping concrete, brick, and stone.",
+    "specifications": "High-carbon steel, shock-absorbing grip",
+    "sizes": [
+      {
+        "size": "10\"",
+        "price": "490.00"
+      },
+      {
+        "size": "12\"",
+        "price": "525.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id22",
+    "name": "Combination Pliers (Heavy)",
+    "category": "Hand Tools",
+    "image": "/products/22.webp",
+    "description": "Heavy-duty combination pliers for gripping, twisting, and cutting wires.",
+    "specifications": "Insulated comfort handles, hardened jaws",
+    "sizes": [
+      {
+        "size": "8\"",
+        "price": "690.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id23",
+    "name": "Concrete Nail",
+    "category": "Fasteners & Screws",
+    "image": "/products/23.webp",
+    "description": "High-carbon steel masonry nails designed to penetrate concrete and brick walls.",
+    "specifications": "Hardened fluted/smooth shank, corrosion-resistant finish",
+    "sizes": [
+      {
+        "size": "1\"",
+        "price": "625.00"
+      },
+      {
+        "size": "1 1/2\"",
+        "price": "625.00"
+      },
+      {
+        "size": "2\"",
+        "price": "625.00"
+      },
+      {
+        "size": "2 1/2\"",
+        "price": "625.00"
+      },
+      {
+        "size": "4\"",
+        "price": "625.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id24",
+    "name": "Cup Brush Brass",
+    "category": "Abrasives & Cutting",
+    "image": "/products/24.webp",
+    "description": "Brass-coated wire cup brush for rust removal, deburring, and surface cleaning.",
+    "specifications": "Angle grinder compatible, crimped wire bristles",
+    "sizes": [
+      {
+        "size": "4\"",
+        "price": "165.00"
+      },
+      {
+        "size": "4 1/2\"",
+        "price": "245.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id25",
+    "name": "Cup Brush Iron",
+    "category": "Abrasives & Cutting",
+    "image": "/products/25.webp",
+    "description": "Heavy-duty iron wire cup brush for aggressive paint stripping and metal cleaning.",
+    "specifications": "Twisted steel bristles, high-RPM rated",
+    "sizes": [
+      {
+        "size": "4\"",
+        "price": "215.00"
+      },
+      {
+        "size": "4 1/2\"",
+        "price": "275.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id26",
+    "name": "Cutting Pliers Heavy",
+    "category": "Hand Tools",
+    "image": "/products/26.webp",
+    "description": "Precision diagonal cutting pliers for clean snipping of electrical wires and cables.",
+    "specifications": "Hardened cutting edges, ergonomic grip",
+    "sizes": [
+      {
+        "size": "6\"",
+        "price": "645.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id27",
+    "name": "Cutting Wheel BKH",
+    "category": "Abrasives & Cutting",
+    "image": "/products/27.webp",
+    "description": "High-performance abrasive cutting disc for fast and clean cuts on metal and steel.",
+    "specifications": "Reinforced fiberglass mesh, clean burr-free cutting",
+    "sizes": [
+      {
+        "size": "4\" x 1/8",
+        "price": "50.00"
+      },
+      {
+        "size": "4.5\" x 1/16",
+        "price": "75.00"
+      },
+      {
+        "size": "4.5\" x 1/8",
+        "price": "60.00"
+      },
+      {
+        "size": "7\" x 1/8",
+        "price": "165.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id28",
+    "name": "Door Lock (Union)",
+    "category": "Locks & Security",
+    "image": "/products/28.webp",
+    "description": "Premium Union mortise door lock offering reliable residential and office security.",
+    "specifications": "Solid steel latch, corrosion-resistant finish",
+    "sizes": [
+      {
+        "size": "Standard",
+        "price": "4650.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id29",
+    "name": "Door Lock Bathroom Box",
+    "category": "Locks & Security",
+    "image": "/products/29.webp",
+    "description": "Privacy lockset designed specifically for bathroom and washroom doors.",
+    "specifications": "Moisture-resistant finish, easy turn-knob locking",
+    "sizes": [
+      {
+        "size": "Standard",
+        "price": "850.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id30",
+    "name": "Double Side Tape",
+    "category": "Tapes & Adhesives",
+    "image": "/products/30.webp",
+    "description": "Multi-purpose double-sided adhesive tape for crafts, mounting, and light repairs.",
+    "specifications": "Strong dual-sided adhesive, easy peel liner",
+    "sizes": [
+      {
+        "size": "1/2\" White",
+        "price": "150.00"
+      },
+      {
+        "size": "Yellow",
+        "price": "190.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id31",
+    "name": "Drill Bit (Gold)",
+    "category": "Drill Bits & Accessories",
+    "image": "/products/31.webp",
+    "description": "Titanium-coated HSS twist drill bits for smooth drilling into metal, wood, and plastic.",
+    "specifications": "Gold oxide/TiN finish, heat-resistant tip",
+    "sizes": [
+      {
+        "size": "1/8\"",
+        "price": "12.50"
+      },
+      {
+        "size": "5/32\"",
+        "price": "20.00"
+      },
+      {
+        "size": "3/16\"",
+        "price": "57.50"
+      },
+      {
+        "size": "1/4\"",
+        "price": "85.00"
+      },
+      {
+        "size": "5/16\"",
+        "price": "130.00"
+      },
+      {
+        "size": "3/8\"",
+        "price": "175.00"
+      },
+      {
+        "size": "1/2\"",
+        "price": "375.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id32",
+    "name": "Drill Bit (Presto)",
+    "category": "Drill Bits & Accessories",
+    "image": "/products/32.webp",
+    "description": "Precision-ground Presto HSS drill bits for industrial and workshop applications.",
+    "specifications": "High-speed steel, extended tool life",
+    "sizes": [
+      {
+        "size": "1/8\"",
+        "price": "30.00"
+      },
+      {
+        "size": "3/16\"",
+        "price": "82.00"
+      },
+      {
+        "size": "1/4\"",
+        "price": "110.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id33",
+    "name": "Drill Bit (China)",
+    "category": "Drill Bits & Accessories",
+    "image": "/products/33.webp",
+    "description": "Economical masonry drill bits for everyday drilling into brick, block, and concrete.",
+    "specifications": "Carbide-tipped point, flute dust clearance",
+    "sizes": [
+      {
+        "size": "5mm",
+        "price": "35.00"
+      },
+      {
+        "size": "6mm",
+        "price": "45.00"
+      },
+      {
+        "size": "8mm",
+        "price": "55.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id34",
+    "name": "Drill Bit (Joran)",
+    "category": "Drill Bits & Accessories",
+    "image": "/products/34.webp",
+    "description": "High-quality Joran masonry drill bits engineered for tough concrete and stone.",
+    "specifications": "Tungsten carbide tip, heavy-duty shank",
+    "sizes": [
+      {
+        "size": "5mm",
+        "price": "65.00"
+      },
+      {
+        "size": "6mm",
+        "price": "75.00"
+      },
+      {
+        "size": "7mm",
+        "price": "95.00"
+      },
+      {
+        "size": "8mm",
+        "price": "105.00"
+      },
+      {
+        "size": "10mm",
+        "price": "145.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id35",
+    "name": "Dry Wall Screw Black",
+    "category": "Fasteners & Screws",
+    "image": "/products/35.webp",
+    "description": "Black phosphate drywall screws with bugle head for gypsum board and wood fastening.",
+    "specifications": "Fine/coarse sharp thread, corrosion-resistant black coating",
+    "sizes": [
+      {
+        "size": "5/8\" x 5 (1000pcs)",
+        "price": "675.00"
+      },
+      {
+        "size": "3/4\" x 6 (1000pcs)",
+        "price": "850.00"
+      },
+      {
+        "size": "3/4\" x 7 (1000pcs)",
+        "price": "950.00"
+      },
+      {
+        "size": "3/4\" x 8 (500pcs)",
+        "price": "675.00"
+      },
+      {
+        "size": "3/4\" x 8 (1000pcs)",
+        "price": "1100.00"
+      },
+      {
+        "size": "1\" x 6 (1000pcs)",
+        "price": "985.00"
+      },
+      {
+        "size": "1\" x 7 (500pcs)",
+        "price": "640.00"
+      },
+      {
+        "size": "1\" x 8 (500pcs)",
+        "price": "725.00"
+      },
+      {
+        "size": "1 1/4\" x 7 (500pcs)",
+        "price": "725.00"
+      },
+      {
+        "size": "1 1/4\" x 8 (500pcs)",
+        "price": "840.00"
+      },
+      {
+        "size": "1 1/2\" x 8 (500pcs)",
+        "price": "975.00"
+      },
+      {
+        "size": "1 1/2\" x 10 (250pcs)",
+        "price": "675.00"
+      },
+      {
+        "size": "2\" x 8 (250pcs)",
+        "price": "675.00"
+      },
+      {
+        "size": "2\" x 10 (250pcs)",
+        "price": "850.00"
+      },
+      {
+        "size": "2 1/2\" x 10 (250pcs)",
+        "price": "1075.00"
+      },
+      {
+        "size": "3\" x 10 (200pcs)",
+        "price": "1050.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id36",
+    "name": "Duct Tape",
+    "category": "Tapes & Adhesives",
+    "image": "/products/36.webp",
+    "description": "Heavy-duty cloth-backed duct tape for sealing, patching, and bundling tasks.",
+    "specifications": "Water-resistant, hand-tearable strong weave",
+    "sizes": [
+      {
+        "size": "2\"",
+        "price": "425.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id37",
+    "name": "Fan Hooks",
+    "category": "Fasteners & Screws",
+    "image": "/products/37.webp",
+    "description": "Heavy-duty steel ceiling fan hook fastener for safe overhead mounting.",
+    "specifications": "Galvanized steel, high load-bearing capacity",
+    "sizes": [
+      {
+        "size": "8mm",
+        "price": "57.50"
+      },
+      {
+        "size": "10mm",
+        "price": "95.00"
+      },
+      {
+        "size": "12mm",
+        "price": "195.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id38",
+    "name": "Fiber Glass Tape",
+    "category": "Tapes & Adhesives",
+    "image": "/products/38.webp",
+    "description": "Self-adhesive fiberglass mesh tape for reinforcing drywall joints and preventing cracks.",
+    "specifications": "Alkali-resistant mesh, strong tackiness",
+    "sizes": [
+      {
+        "size": "2\" 20MTR",
+        "price": "190.00"
+      },
+      {
+        "size": "2\" 45MM",
+        "price": "410.00"
+      },
+      {
+        "size": "2\" 90MTR",
+        "price": "695.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id39",
+    "name": "Floating Valve (Brass)",
+    "category": "Plumbing & Valves",
+    "image": "/products/39.webp",
+    "description": "Solid brass float valve for durable water level regulation in overhead tanks.",
+    "specifications": "Corrosion-resistant brass body, leak-proof seal",
+    "sizes": [
+      {
+        "size": "1/2\"",
+        "price": "1475.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id40",
+    "name": "Foundation Rope",
+    "category": "Masonry & Construction",
+    "image": "/products/40.webp",
+    "description": "Durable construction layout line for marking foundations, walls, and boundaries.",
+    "specifications": "High-strength braided cord, weather-resistant",
+    "sizes": [
+      {
+        "size": "27, 30",
+        "price": "145.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id41",
+    "name": "Garden Rake",
+    "category": "Garden Tools",
+    "image": "/products/41.webp",
+    "description": "Sturdy metal garden rake for clearing leaves, leveling soil, and yard maintenance.",
+    "specifications": "Painted steel teeth, rust-resistant finish",
+    "sizes": [
+      {
+        "size": "10 Teeth",
+        "price": "300.00"
+      },
+      {
+        "size": "12 Teeth",
+        "price": "355.00"
+      },
+      {
+        "size": "14 Teeth",
+        "price": "410.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id42",
+    "name": "Gas Regulator L/P",
+    "category": "Plumbing & Valves",
+    "image": "/products/42.webp",
+    "description": "Low-pressure LPG gas regulator designed for safe domestic cylinder connections.",
+    "specifications": "Leak-tested valve, durable metal body",
+    "sizes": [
+      {
+        "size": "Standard",
+        "price": "850.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id43",
+    "name": "GI Clip",
+    "category": "Fasteners & Screws",
+    "image": "/products/43.webp",
+    "description": "Galvanized iron pipe saddle clips for mounting pipes and conduits to walls.",
+    "specifications": "Rust-resistant galvanized iron, twin-hole mount",
+    "sizes": [
+      {
+        "size": "3/4\"",
+        "price": "12.00"
+      },
+      {
+        "size": "1\"",
+        "price": "14.00"
+      },
+      {
+        "size": "1 1/2\"",
+        "price": "22.00"
+      },
+      {
+        "size": "2\"",
+        "price": "30.00"
+      },
+      {
+        "size": "3\"",
+        "price": "50.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id44",
+    "name": "Globe Long Arm Padlock",
+    "category": "Locks & Security",
+    "image": "/products/44.webp",
+    "description": "Extended-shackle Globe padlock ideal for wide hasps, gates, and chains.",
+    "specifications": "Hardened steel long shackle, solid lock body",
+    "sizes": [
+      {
+        "size": "1 1/2\"",
+        "price": "795.00"
+      },
+      {
+        "size": "2\"",
+        "price": "1290.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id45",
+    "name": "Globe Pad Lock",
+    "category": "Locks & Security",
+    "image": "/products/45.webp",
+    "description": "Reliable everyday Globe padlock for lockers, doors, toolboxes, and gates.",
+    "specifications": "Corrosion-resistant body, precision key cylinder",
+    "sizes": [
+      {
+        "size": "3/4\"",
+        "price": "300.00"
+      },
+      {
+        "size": "1\"",
+        "price": "385.00"
+      },
+      {
+        "size": "1 1/4\"",
+        "price": "520.00"
+      },
+      {
+        "size": "1 1/2\"",
+        "price": "685.00"
+      },
+      {
+        "size": "2 1/2\"",
+        "price": "1900.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id46",
+    "name": "Grinding Wheel Branca",
+    "category": "Abrasives & Cutting",
+    "image": "/products/46.webp",
+    "description": "Heavy-duty depressed-center grinding wheel for weld smoothing and metal shaping.",
+    "specifications": "High abrasive durability, angle grinder fit",
+    "sizes": [
+      {
+        "size": "4\" x 1/4",
+        "price": "135.00"
+      },
+      {
+        "size": "4.5\" x 1/4",
+        "price": "180.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id47",
+    "name": "Hacksaw Blade",
+    "category": "Hand Tools",
+    "image": "/products/47.webp",
+    "description": "Sharp metal-cutting hacksaw blade for cutting pipes, rods, and PVC.",
+    "specifications": "Flexible high-speed teeth, long cutting life",
+    "sizes": [
+      {
+        "size": "Air Brand",
+        "price": "18.50"
+      },
+      {
+        "size": "Heavy",
+        "price": "190.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id48",
+    "name": "Hacksaw Frame Heavy",
+    "category": "Hand Tools",
+    "image": "/products/48.webp",
+    "description": "Rigid heavy-duty hacksaw frame with adjustable tension for accurate sawing.",
+    "specifications": "Tubular metal frame, ergonomic handle",
+    "sizes": [
+      {
+        "size": "Standard",
+        "price": "685.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id49",
+    "name": "Hand Saw (Plastic Handle)",
+    "category": "Hand Tools",
+    "image": "/products/49.webp",
+    "description": "Sharp wood-cutting hand saw designed for smooth carpentry and DIY cuts.",
+    "specifications": "Tempered steel blade, comfortable plastic handle",
+    "sizes": [
+      {
+        "size": "18\"",
+        "price": "740.00"
+      },
+      {
+        "size": "20\"",
+        "price": "775.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id50",
+    "name": "Hose Clip",
+    "category": "Plumbing & Valves",
+    "image": "/products/50.webp",
+    "description": "Adjustable worm-drive hose clamp for securing flexible water and gas hoses.",
+    "specifications": "Corrosion-resistant metal band, smooth screw drive",
+    "sizes": [
+      {
+        "size": "1/2\"",
+        "price": "7.50"
+      },
+      {
+        "size": "5/8\"",
+        "price": "8.50"
+      },
+      {
+        "size": "3/4\"",
+        "price": "9.50"
+      },
+      {
+        "size": "1\"",
+        "price": "12.00"
+      },
+      {
+        "size": "1 1/4\"",
+        "price": "15.00"
+      },
+      {
+        "size": "1 1/2\"",
+        "price": "17.50"
+      },
+      {
+        "size": "2\"",
+        "price": "24.00"
+      },
+      {
+        "size": "2 1/2\"",
+        "price": "27.50"
+      },
+      {
+        "size": "3\"",
+        "price": "32.50"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id51",
+    "name": "Insulation Tape H/P",
+    "category": "Tapes & Adhesives",
+    "image": "/products/51.webp",
+    "description": "Flame-retardant PVC electrical insulation tape for safe wire splicing and protection.",
+    "specifications": "High dielectric strength, flexible stretch",
+    "sizes": [
+      {
+        "size": "Standard",
+        "price": "50.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id52",
+    "name": "Lock Barrel with Cylinder",
+    "category": "Locks & Security",
+    "image": "/products/52.webp",
+    "description": "Replacement door lock barrel and key cylinder assembly.",
+    "specifications": "Brass/metal core, smooth key operation",
+    "sizes": [
+      {
+        "size": "Standard",
+        "price": "600.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id53",
+    "name": "Magic Pad Sticky",
+    "category": "Abrasives & Cutting",
+    "image": "/products/53.webp",
+    "description": "Hook-and-loop backing pad for attaching sanding and polishing discs to grinders.",
+    "specifications": "Durable adhesive grip, standard arbor thread",
+    "sizes": [
+      {
+        "size": "4\"",
+        "price": "110.00"
+      },
+      {
+        "size": "4 1/2\"",
+        "price": "125.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id54",
+    "name": "Masking Tape",
+    "category": "Tapes & Adhesives",
+    "image": "/products/54.webp",
+    "description": "Crepe paper painter's masking tape for clean edges and residue-free removal.",
+    "specifications": "Easy tear, gentle adhesive suitable for painted walls",
+    "sizes": [
+      {
+        "size": "1\"",
+        "price": "105.00"
+      },
+      {
+        "size": "1\" Jumbo",
+        "price": "190.00"
+      },
+      {
+        "size": "2\" (Baby)",
+        "price": "125.00"
+      },
+      {
+        "size": "2\" Jumbo",
+        "price": "375.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id55",
+    "name": "Mason Trowel (R/G)",
+    "category": "Masonry & Construction",
+    "image": "/products/55.webp",
+    "description": "Bricklaying and plastering trowel with comfortable rubber grip handle.",
+    "specifications": "Tempered steel blade, anti-slip rubber grip",
+    "sizes": [
+      {
+        "size": "6\"",
+        "price": "245.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id56",
+    "name": "No Leak Waterproof Tape",
+    "category": "Tapes & Adhesives",
+    "image": "/products/56.webp",
+    "description": "Heavy-duty waterproof sealing tape for roof leaks, gutters, and pipe repairs.",
+    "specifications": "Weatherproof bitumen/butyl seal, strong adhesion",
+    "sizes": [
+      {
+        "size": "2\" 10MTR",
+        "price": "725.00"
+      },
+      {
+        "size": "3\" 10MTR",
+        "price": "1050.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id57",
+    "name": "Non Return Valve (Brass)",
+    "category": "Plumbing & Valves",
+    "image": "/products/57.webp",
+    "description": "Brass check valve preventing backflow in water pumps and plumbing lines.",
+    "specifications": "Solid brass construction, threaded ends",
+    "sizes": [
+      {
+        "size": "1/2\"",
+        "price": "575.00"
+      },
+      {
+        "size": "1\"",
+        "price": "975.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id58",
+    "name": "Non Return Valve (S/S)",
+    "category": "Plumbing & Valves",
+    "image": "/products/58.webp",
+    "description": "Stainless steel check valve offering superior corrosion resistance and longevity.",
+    "specifications": "Stainless steel body, spring-loaded mechanism",
+    "sizes": [
+      {
+        "size": "1/2\"",
+        "price": "860.00"
+      },
+      {
+        "size": "1\"",
+        "price": "1475.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id59",
+    "name": "Nose Pliers Heavy",
+    "category": "Hand Tools",
+    "image": "/products/59.webp",
+    "description": "Long-nose pliers for bending wire, reaching tight spaces, and precision gripping.",
+    "specifications": "Forged steel jaws, insulated grip handles",
+    "sizes": [
+      {
+        "size": "6\"",
+        "price": "650.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id60",
+    "name": "Paper Cutter",
+    "category": "Hand Tools",
+    "image": "/products/60.webp",
+    "description": "Retractable utility knife for clean cutting of cardboard, packaging, and paper.",
+    "specifications": "Snap-off sharp blade, safety lock slider",
+    "sizes": [
+      {
+        "size": "Standard",
+        "price": "175.00"
+      },
+      {
+        "size": "Card",
+        "price": "330.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id61",
+    "name": "Plastering Trowel (W/H)",
+    "category": "Masonry & Construction",
+    "image": "/products/61.webp",
+    "description": "Smooth finishing plastering trowel fitted with a sturdy wooden handle.",
+    "specifications": "Flat hardened steel blade, ergonomic wooden grip",
+    "sizes": [
+      {
+        "size": "10\"",
+        "price": "465.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id62",
+    "name": "Pop Rivet",
+    "category": "Fasteners & Screws",
+    "image": "/products/62.webp",
+    "description": "Blind pop rivets for fast, permanent fastening of sheet metal and thin materials.",
+    "specifications": "Aluminium body with steel mandrel, bulk pack",
+    "sizes": [
+      {
+        "size": "5/32\" x 3/8 (1000pcs)",
+        "price": "1210.00"
+      },
+      {
+        "size": "5/32\" x 3/4 (500pcs)",
+        "price": "1155.00"
+      },
+      {
+        "size": "3/16\" x 1/2 (500pcs)",
+        "price": "1265.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id63",
+    "name": "PVC Union",
+    "category": "Plumbing & Valves",
+    "image": "/products/63.webp",
+    "description": "Removable PVC pipe union coupling allowing easy disconnection for maintenance.",
+    "specifications": "High-pressure PVC, leak-proof rubber ring seal",
+    "sizes": [
+      {
+        "size": "2\"",
+        "price": "1070.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id64",
+    "name": "Rat Trap",
+    "category": "Hardware Items",
+    "image": "/products/64.webp",
+    "description": "Simple and effective mechanical trap for indoor and outdoor rodent control.",
+    "specifications": "Strong spring mechanism, reusable",
+    "sizes": [
+      {
+        "size": "Standard",
+        "price": "105.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id65",
+    "name": "Roller Brush Halls",
+    "category": "Painting Tools",
+    "image": "/products/65.webp",
+    "description": "Quality paint roller brush providing smooth, even coverage on walls and ceilings.",
+    "specifications": "Lint-resistant sleeve, sturdy metal frame",
+    "sizes": [
+      {
+        "size": "Standard",
+        "price": "375.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id66",
+    "name": "Scraper Rubber Grip",
+    "category": "Painting Tools",
+    "image": "/products/66.webp",
+    "description": "Flexible putty knife and scraper with rubber handle for filling and stripping.",
+    "specifications": "Stainless/polished steel blade, non-slip grip",
+    "sizes": [
+      {
+        "size": "2\"",
+        "price": "135.00"
+      },
+      {
+        "size": "3\"",
+        "price": "175.00"
+      },
+      {
+        "size": "4\"",
+        "price": "205.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id67",
+    "name": "Scraper Set Plastic",
+    "category": "Painting Tools",
+    "image": "/products/67.webp",
+    "description": "4-piece lightweight plastic scraper set ideal for putty, caulk, and filler work.",
+    "specifications": "Flexible scratch-free edges, assorted widths",
+    "sizes": [
+      {
+        "size": "4 PCS",
+        "price": "130.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id68",
+    "name": "Screw Driver (P/H)",
+    "category": "Hand Tools",
+    "image": "/products/68.webp",
+    "description": "General-purpose screwdriver with durable plastic handle for everyday fastening.",
+    "specifications": "Hardened steel shaft, comfortable fluted grip",
+    "sizes": [
+      {
+        "size": "4\"",
+        "price": "165.00"
+      },
+      {
+        "size": "6\"",
+        "price": "190.00"
+      },
+      {
+        "size": "8\"",
+        "price": "245.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id69",
+    "name": "Senji Pad Lock",
+    "category": "Locks & Security",
+    "image": "/products/69.webp",
+    "description": "Economical and dependable Senji padlock suitable for bags, doors, and gates.",
+    "specifications": "Durable metal body, hardened shackle",
+    "sizes": [
+      {
+        "size": "1\"",
+        "price": "140.00"
+      },
+      {
+        "size": "1 1/4\"",
+        "price": "205.00"
+      },
+      {
+        "size": "1 1/2\"",
+        "price": "260.00"
+      },
+      {
+        "size": "2\"",
+        "price": "425.00"
+      },
+      {
+        "size": "2 1/2\"",
+        "price": "625.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id70",
+    "name": "Senji Pad Lock Long Arm",
+    "category": "Locks & Security",
+    "image": "/products/70.webp",
+    "description": "Long-shackle Senji padlock designed for hard-to-reach latches and shutters.",
+    "specifications": "Extended hardened shackle, reliable locking",
+    "sizes": [
+      {
+        "size": "1 1/2\"",
+        "price": "290.00"
+      },
+      {
+        "size": "2\"",
+        "price": "460.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id71",
+    "name": "Sheet Screw (Roofing)",
+    "category": "Fasteners & Screws",
+    "image": "/products/71.webp",
+    "description": "Heavy-duty roofing screw suitable for securing corrugated and metal roof sheets.",
+    "specifications": "Corrosion-resistant coating, hex head",
+    "sizes": [
+      {
+        "size": "3\"",
+        "price": "590.00"
+      },
+      {
+        "size": "3 1/2\"",
+        "price": "590.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id72",
+    "name": "Silicone Gum & Sealant",
+    "category": "Tapes & Adhesives",
+    "image": "/products/72.webp",
+    "description": "Waterproof silicone sealant for sealing gaps around windows, sinks, and joints.",
+    "specifications": "Flexible waterproof cure, mildew resistant",
+    "sizes": [
+      {
+        "size": "Clear Card 15G V-Tech",
+        "price": "110.00"
+      },
+      {
+        "size": "Card 35G",
+        "price": "175.00"
+      },
+      {
+        "size": "Card 85G",
+        "price": "280.00"
+      },
+      {
+        "size": "280ML Cartridge",
+        "price": "540.00"
+      },
+      {
+        "size": "Clear 270ML V-Tech",
+        "price": "750.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id73",
+    "name": "Silicone Gasket (Grey)",
+    "category": "Tapes & Adhesives",
+    "image": "/products/73.webp",
+    "description": "High-temperature grey silicone gasket maker for automotive and engine sealing.",
+    "specifications": "Oil and heat resistant, flexible cure",
+    "sizes": [
+      {
+        "size": "15G",
+        "price": "205.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id74",
+    "name": "Silicone Gun (Yellow) Heavy",
+    "category": "Hand Tools",
+    "image": "/products/74.webp",
+    "description": "Heavy-duty caulking gun designed for smooth dispensing of standard silicone cartridges.",
+    "specifications": "Reinforced steel frame, drip-free trigger",
+    "sizes": [
+      {
+        "size": "Standard",
+        "price": "495.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id75",
+    "name": "Steel Pad Lock",
+    "category": "Locks & Security",
+    "image": "/products/75.webp",
+    "description": "Solid steel padlock offering tough resistance against cutting and prying.",
+    "specifications": "Hardened steel body, anti-rust plating",
+    "sizes": [
+      {
+        "size": "1 1/2\"",
+        "price": "385.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id76",
+    "name": "Steel Shovel",
+    "category": "Garden Tools",
+    "image": "/products/76.webp",
+    "description": "Heavy-duty steel shovel for digging, moving sand, gravel, and construction debris.",
+    "specifications": "Reinforced steel blade, durable finish",
+    "sizes": [
+      {
+        "size": "Standard",
+        "price": "925.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id77",
+    "name": "Super Glue Gum",
+    "category": "Tapes & Adhesives",
+    "image": "/products/77.webp",
+    "description": "Fast-setting instant adhesive suitable for quick household and workshop repairs.",
+    "specifications": "Rapid bond, works on plastic, rubber, and metal",
+    "sizes": [
+      {
+        "size": "Asian",
+        "price": "355.00"
+      },
+      {
+        "size": "V-Tech",
+        "price": "715.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id78",
+    "name": "Steel Measuring Tape",
+    "category": "Measuring & Layout Tools",
+    "image": "/products/78.webp",
+    "description": "Retractable steel measuring tape with clear markings and reliable locking button.",
+    "specifications": "Durable coated blade, belt clip included",
+    "sizes": [
+      {
+        "size": "3 MTR",
+        "price": "195.00"
+      },
+      {
+        "size": "5 MTR",
+        "price": "275.00"
+      },
+      {
+        "size": "7.5 MTR",
+        "price": "495.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id79",
+    "name": "Tower Bolt (Conssen)",
+    "category": "Locks & Security",
+    "image": "/products/79.webp",
+    "description": "Sliding barrel tower bolt for securing wooden or metal doors and windows.",
+    "specifications": "Corrosion-resistant finish, smooth sliding rod",
+    "sizes": [
+      {
+        "size": "4\"",
+        "price": "230.00"
+      },
+      {
+        "size": "6\"",
+        "price": "275.00"
+      },
+      {
+        "size": "8\"",
+        "price": "330.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id80",
+    "name": "Wall Plug",
+    "category": "Fasteners & Screws",
+    "image": "/products/80.webp",
+    "description": "Expansion plastic wall plugs for firm screw anchoring in brick, concrete, and plaster.",
+    "specifications": "Ribbed anti-rotation grip, durable polymer",
+    "sizes": [
+      {
+        "size": "No-06",
+        "price": "85.00"
+      },
+      {
+        "size": "No-07",
+        "price": "125.00"
+      },
+      {
+        "size": "No-08",
+        "price": "135.00"
+      },
+      {
+        "size": "No-10",
+        "price": "145.00"
+      },
+      {
+        "size": "No-12",
+        "price": "150.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id81",
+    "name": "Welco Pad (Orange P/H)",
+    "category": "Abrasives & Cutting",
+    "image": "/products/81.webp",
+    "description": "Durable orange backing pad for angle grinders and surface finishing discs.",
+    "specifications": "Plastic hub backing, balanced rotation",
+    "sizes": [
+      {
+        "size": "4.5\"",
+        "price": "120.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id82",
+    "name": "Wire Brush (Plastic Handle)",
+    "category": "Abrasives & Cutting",
+    "image": "/products/82.webp",
+    "description": "Hand wire brush with plastic handle for removing rust, paint, and weld slag.",
+    "specifications": "Stiff steel bristles, ergonomic plastic grip",
+    "sizes": [
+      {
+        "size": "5 Row",
+        "price": "1350.00"
+      },
+      {
+        "size": "6 Row",
+        "price": "1400.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id83",
+    "name": "Wire Brush (Wooden Handle)",
+    "category": "Abrasives & Cutting",
+    "image": "/products/83.webp",
+    "description": "Traditional wooden-handle wire brush built for heavy-duty scrubbing and surface prep.",
+    "specifications": "High-tensile wire bristles, solid wood handle",
+    "sizes": [
+      {
+        "size": "5 Row",
+        "price": "1350.00"
+      },
+      {
+        "size": "6 Row",
+        "price": "1400.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id84",
+    "name": "ABS Sink Waste",
+    "category": "Ceramic & Bathware",
+    "image": "/products/84.webp",
+    "description": "Lightweight corrosion-proof ABS basin waste fitting for smooth drainage.",
+    "specifications": "Rust-free ABS construction, standard threading",
+    "sizes": [
+      {
+        "size": "1 1/4\"",
+        "price": "390.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id85",
+    "name": "Bath Accessories Set X.K.D (Square)",
+    "category": "Ceramic & Bathware",
+    "image": "/products/85.webp",
+    "description": "Complete 7-piece square bathroom accessory set for a modern coordinated look.",
+    "specifications": "Corrosion-resistant chrome/steel finish, wall-mounted",
+    "sizes": [
+      {
+        "size": "7 PCS",
+        "price": "10500.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id86",
+    "name": "Angle Valve",
+    "category": "Ceramic & Bathware",
+    "image": "/products/86.webp",
+    "description": "Wall-mounted angle stop valve for controlling water flow to sinks, toilets, and geysers.",
+    "specifications": "Corrosion-resistant finish, smooth shut-off",
+    "sizes": [
+      {
+        "size": "304 Stainless",
+        "price": "425.00"
+      },
+      {
+        "size": "New 1/2\"",
+        "price": "450.00"
+      },
+      {
+        "size": "1/2\" L/T (Rega)",
+        "price": "575.00"
+      },
+      {
+        "size": "1/2\" (Square) King",
+        "price": "690.00"
+      },
+      {
+        "size": "New 1/2\" (King)",
+        "price": "825.00"
+      },
+      {
+        "size": "1/2\" (L/T) CTC",
+        "price": "875.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id87",
+    "name": "Bidet Head P/H",
+    "category": "Ceramic & Bathware",
+    "image": "/products/87.webp",
+    "description": "Replacement handheld bidet sprayer head with ergonomic thumb trigger.",
+    "specifications": "Lightweight durable plastic, standard 1/2\" connection",
+    "sizes": [
+      {
+        "size": "1/2\"",
+        "price": "235.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id88",
+    "name": "Bidet Shower Set",
+    "category": "Ceramic & Bathware",
+    "image": "/products/88.webp",
+    "description": "Complete handheld bidet shower kit with flexible hose and wall bracket.",
+    "specifications": "Leak-resistant seal, ergonomic spray control",
+    "sizes": [
+      {
+        "size": "P/H 1/2\"",
+        "price": "440.00"
+      },
+      {
+        "size": "King-CTC",
+        "price": "1485.00"
+      },
+      {
+        "size": "Nickel Brimex",
+        "price": "1950.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id89",
+    "name": "Bib Tap (Plastic)",
+    "category": "Ceramic & Bathware",
+    "image": "/products/89.webp",
+    "description": "Lightweight rust-proof plastic bib tap ideal for outdoor and utility areas.",
+    "specifications": "Durable virgin plastic, smooth turning handle",
+    "sizes": [
+      {
+        "size": "1/2\"",
+        "price": "140.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id90",
+    "name": "Brush Holder",
+    "category": "Ceramic & Bathware",
+    "image": "/products/90.webp",
+    "description": "Wall-mounted toothbrush and tumbler holder for tidy bathroom organization.",
+    "specifications": "Moisture-resistant finish, easy wall installation",
+    "sizes": [
+      {
+        "size": "Red Box",
+        "price": "525.00"
+      },
+      {
+        "size": "Wesda",
+        "price": "775.00"
+      },
+      {
+        "size": "Square Heavy",
+        "price": "1375.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id91",
+    "name": "Cistern Fittings Dual",
+    "category": "Ceramic & Bathware",
+    "image": "/products/91.webp",
+    "description": "Water-saving dual-flush internal mechanism for toilet cisterns.",
+    "specifications": "Adjustable water volume, durable rubber seals",
+    "sizes": [
+      {
+        "size": "Standard",
+        "price": "1050.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id92",
+    "name": "Cistern Fittings Nails",
+    "category": "Ceramic & Bathware",
+    "image": "/products/92.webp",
+    "description": "Mounting bolt and nail kit for securely installing toilet cistern tanks.",
+    "specifications": "Corrosion-resistant hardware, leak-proof washers",
+    "sizes": [
+      {
+        "size": "Standard",
+        "price": "110.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id93",
+    "name": "Commode Nail Packet",
+    "category": "Ceramic & Bathware",
+    "image": "/products/93.webp",
+    "description": "Floor-mounting screw and cap packet for securing ceramic commodes.",
+    "specifications": "Rust-resistant fasteners with decorative caps",
+    "sizes": [
+      {
+        "size": "Packet",
+        "price": "90.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id94",
+    "name": "Corner Shelf Single 304",
+    "category": "Ceramic & Bathware",
+    "image": "/products/94.webp",
+    "description": "Space-saving stainless steel corner shelf for shower toiletries and soap.",
+    "specifications": "304 grade stainless steel, rust-proof finish",
+    "sizes": [
+      {
+        "size": "Single",
+        "price": "1300.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id95",
+    "name": "CP Cup Square",
+    "category": "Ceramic & Bathware",
+    "image": "/products/95.webp",
+    "description": "Chrome-plated square cover flange for concealing pipe holes cleanly.",
+    "specifications": "Polished chrome finish, corrosion-resistant",
+    "sizes": [
+      {
+        "size": "Standard",
+        "price": "45.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id96",
+    "name": "Flexible Hose P/H",
+    "category": "Ceramic & Bathware",
+    "image": "/products/96.webp",
+    "description": "Flexible connector hose for linking angle valves to taps and cisterns.",
+    "specifications": "Pressure-resistant core, leak-proof nuts",
+    "sizes": [
+      {
+        "size": "1.5 Feet",
+        "price": "155.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id97",
+    "name": "Garden Tap",
+    "category": "Ceramic & Bathware",
+    "image": "/products/97.webp",
+    "description": "Durable outdoor garden tap suitable for watering, washing, and general utility.",
+    "specifications": "Weather-resistant finish, smooth flow control",
+    "sizes": [
+      {
+        "size": "1/2\" P/H",
+        "price": "160.00"
+      },
+      {
+        "size": "1/2\" Usha",
+        "price": "750.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id98",
+    "name": "Jet Shower",
+    "category": "Ceramic & Bathware",
+    "image": "/products/98.webp",
+    "description": "High-pressure jet shower spray head with comfortable grip and smooth flow.",
+    "specifications": "Corrosion-resistant finish, easy installation",
+    "sizes": [
+      {
+        "size": "PVC India",
+        "price": "320.00"
+      },
+      {
+        "size": "Clear 1/2\" New",
+        "price": "685.00"
+      },
+      {
+        "size": "Nickel 1/2\" King",
+        "price": "685.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id99",
+    "name": "Magic Hose",
+    "category": "Ceramic & Bathware",
+    "image": "/products/99.webp",
+    "description": "Flexible expandable drainage hose ideal for tight spaces beneath sinks and basins.",
+    "specifications": "Corrugated bendable pipe, leak-resistant fittings",
+    "sizes": [
+      {
+        "size": "1 1/4\"",
+        "price": "125.00"
+      },
+      {
+        "size": "1 1/2\"",
+        "price": "130.00"
+      },
+      {
+        "size": "Two in One (King)",
+        "price": "230.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id100",
+    "name": "Salon Mixer Tap",
+    "category": "Ceramic & Bathware",
+    "image": "/products/100.webp",
+    "description": "Commercial-grade hot and cold mixer tap designed for salon wash basins.",
+    "specifications": "Heavy chrome-plated brass, smooth ceramic cartridge",
+    "sizes": [
+      {
+        "size": "Standard",
+        "price": "7425.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id101",
+    "name": "Seat Cover (Round)",
+    "category": "Ceramic & Bathware",
+    "image": "/products/101.webp",
+    "description": "Comfortable round toilet seat cover crafted from durable easy-clean material.",
+    "specifications": "Sturdy hinges, stain-resistant glossy surface",
+    "sizes": [
+      {
+        "size": "Round",
+        "price": "1925.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id102",
+    "name": "Seat Cover Nails",
+    "category": "Ceramic & Bathware",
+    "image": "/products/102.webp",
+    "description": "Replacement hinge bolt and nut set for fixing toilet seat covers.",
+    "specifications": "Moisture-resistant material, secure fit",
+    "sizes": [
+      {
+        "size": "Standard",
+        "price": "110.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id103",
+    "name": "Shirt Hooks Wesda 5R",
+    "category": "Ceramic & Bathware",
+    "image": "/products/103.webp",
+    "description": "5-hook wall-mounted rail for hanging towels, robes, and garments neatly.",
+    "specifications": "Rust-resistant finish, sturdy load support",
+    "sizes": [
+      {
+        "size": "5 Row",
+        "price": "775.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id104",
+    "name": "Sink Outlet (Grey)",
+    "category": "Ceramic & Bathware",
+    "image": "/products/104.webp",
+    "description": "Flexible grey drain outlet pipe for kitchen sinks and wash basins.",
+    "specifications": "Durable corrugated plastic, easy push-fit",
+    "sizes": [
+      {
+        "size": "1.5 MTR",
+        "price": "355.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id105",
+    "name": "Sink Tap",
+    "category": "Ceramic & Bathware",
+    "image": "/products/105.webp",
+    "description": "Swivel-spout sink tap built for reliable everyday kitchen and wash basin use.",
+    "specifications": "Corrosion-resistant finish, smooth lever action",
+    "sizes": [
+      {
+        "size": "Plastic",
+        "price": "320.00"
+      },
+      {
+        "size": "ABS No.01 1/2\"",
+        "price": "475.00"
+      },
+      {
+        "size": "Card L/T",
+        "price": "675.00"
+      },
+      {
+        "size": "Lever Type (S/S)",
+        "price": "1375.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id106",
+    "name": "Sink Waste",
+    "category": "Ceramic & Bathware",
+    "image": "/products/106.webp",
+    "description": "Durable sink drain waste coupling designed for fast drainage and debris capture.",
+    "specifications": "Rust-resistant finish, tight rubber seal",
+    "sizes": [
+      {
+        "size": "4\" (Blue Box)",
+        "price": "490.00"
+      },
+      {
+        "size": "Full Pop 1 1/4\" King",
+        "price": "875.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id107",
+    "name": "Soap Dish & Holder",
+    "category": "Ceramic & Bathware",
+    "image": "/products/107.webp",
+    "description": "Wall-mounted soap dish keeping bar soap dry and within easy reach.",
+    "specifications": "Moisture-resistant finish, self-draining design",
+    "sizes": [
+      {
+        "size": "Wesda Normal",
+        "price": "340.00"
+      },
+      {
+        "size": "Dell (Square)",
+        "price": "375.00"
+      },
+      {
+        "size": "SS Single",
+        "price": "575.00"
+      },
+      {
+        "size": "Square Heavy",
+        "price": "1375.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id108",
+    "name": "Straight Shelf H/T Wesda",
+    "category": "Ceramic & Bathware",
+    "image": "/products/108.webp",
+    "description": "Wall-mounted straight bathroom shelf with guard rail for toiletries.",
+    "specifications": "Corrosion-resistant finish, easy to clean",
+    "sizes": [
+      {
+        "size": "Standard",
+        "price": "1350.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id109",
+    "name": "Cistern Knob (Square)",
+    "category": "Ceramic & Bathware",
+    "image": "/products/109.webp",
+    "description": "Replacement square flush button knob for dual-flush toilet cisterns.",
+    "specifications": "Chrome-plated finish, universal fit",
+    "sizes": [
+      {
+        "size": "Square",
+        "price": "590.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id110",
+    "name": "Telephone Shower",
+    "category": "Ceramic & Bathware",
+    "image": "/products/110.webp",
+    "description": "Handheld telephone-style shower head delivering a steady, comfortable spray.",
+    "specifications": "Corrosion-resistant finish, flexible hose compatible",
+    "sizes": [
+      {
+        "size": "Card",
+        "price": "1020.00"
+      },
+      {
+        "size": "Type (A)",
+        "price": "1425.00"
+      },
+      {
+        "size": "Type (B)",
+        "price": "1425.00"
+      },
+      {
+        "size": "CTC N/L",
+        "price": "1425.00"
+      },
+      {
+        "size": "CTC S/S",
+        "price": "1425.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id111",
+    "name": "Thread Seal Tape",
+    "category": "Ceramic & Bathware",
+    "image": "/products/111.webp",
+    "description": "PTFE plumber's tape for creating watertight seals on threaded pipe joints.",
+    "specifications": "Chemical-resistant PTFE, leak-proof wrap",
+    "sizes": [
+      {
+        "size": "1/2\" Highpower",
+        "price": "32.50"
+      },
+      {
+        "size": "3/4\" Highpower",
+        "price": "52.00"
+      },
+      {
+        "size": "1\" Blue Box",
+        "price": "52.00"
+      },
+      {
+        "size": "1\" Highpower",
+        "price": "57.50"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id112",
+    "name": "Tile Cross Spacer",
+    "category": "Ceramic & Bathware",
+    "image": "/products/112.webp",
+    "description": "Precision plastic tile spacers for achieving uniform grout lines during tiling.",
+    "specifications": "Consistent sizing, easy to position and remove",
+    "sizes": [
+      {
+        "size": "1mm",
+        "price": "65.00"
+      },
+      {
+        "size": "1.5mm",
+        "price": "65.00"
+      },
+      {
+        "size": "2mm",
+        "price": "65.00"
+      },
+      {
+        "size": "2.5mm",
+        "price": "65.00"
+      }
+    ],
+    "featured": true
+  },
+  {
+    "id": "id113",
+    "name": "Washing Machine Inlet Hose",
+    "category": "Ceramic & Bathware",
+    "image": "/products/113.webp",
+    "description": "Flexible water supply inlet hose designed for automatic washing machines.",
+    "specifications": "Burst-resistant reinforcement, universal threaded fit",
+    "sizes": [
+      {
+        "size": "Standard",
+        "price": "425.00"
+      }
     ],
     "featured": true
   }

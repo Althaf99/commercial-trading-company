@@ -178,12 +178,12 @@ export default function CatalogueGrid({ products }: { products: Product[] }) {
         <div className="product-grid catalogue-product-grid" key={`${currentPage}-${term}`}>
           {visibleProducts.map((product, index) => (
             <article className="product-card catalogue-card" key={`${product.id}-${index}`} tabIndex={0} role="button" aria-haspopup="dialog" onClick={(event) => openModal(product, event.currentTarget)} onKeyDown={(event) => { if (event.key === "Enter" || event.key === " ") { event.preventDefault(); openModal(product, event.currentTarget); } }}>
-              <div className="product-image"><Image src={product.image} alt={product.name} width={600} height={600} /></div>
+              <div className="product-image"><Image src={product.image} alt={product.name} width={600} height={600} sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 240px" quality={82} loading={index < 4 ? "eager" : "lazy"} decoding="async" /></div>
               <div className="product-info">
                 <h2>{product.name}</h2>
                 {(!product.sizes || product.sizes.length === 0) && product.price && <p className="product-price">LKR {product.price} /-</p>}
                 {product.sizes?.length === 1 && <p className="product-price">LKR {product.sizes[0].price} /-</p>}
-                <span className="product-details-link">View details <ArrowRight size={16} aria-hidden="true" /></span>
+                <button className="product-details-link" type="button" onClick={(event) => { event.stopPropagation(); openModal(product, event.currentTarget.closest('.catalogue-card') as HTMLElement); }} aria-haspopup="dialog">View details <ArrowRight size={16} aria-hidden="true" /></button>
               </div>
             </article>
           ))}
@@ -195,7 +195,7 @@ export default function CatalogueGrid({ products }: { products: Product[] }) {
         <section ref={productDialogRef} className="product-modal" role="dialog" aria-modal="true" aria-labelledby="product-modal-title">
           <button ref={closeButtonRef} className="modal-close" type="button" onClick={closeModal} aria-label="Close product details"><X size={20} /></button>
           <div className="modal-layout">
-            <div className="modal-image"><Image src={selectedProduct.image} alt={selectedProduct.name} width={900} height={900} /></div>
+            <div className="modal-image"><Image src={selectedProduct.image} alt={selectedProduct.name} width={900} height={900} sizes="(max-width: 760px) 90vw, 420px" quality={82} loading="lazy" decoding="async" /></div>
             <div className="modal-details">
               <p className="modal-kicker">Commercial Trading</p>
               <h2 id="product-modal-title">{selectedProduct.name}</h2>
@@ -220,12 +220,6 @@ export default function CatalogueGrid({ products }: { products: Product[] }) {
           </div>
         </section>
       </div>}
-
-      {pageCount > 1 && <nav className="pagination" aria-label="Product pages">
-        <button type="button" onClick={() => setPage(currentPage - 1)} disabled={currentPage === 1} aria-label="Previous page" title="Previous page"><ArrowLeft size={18} /></button>
-        <span aria-live="polite">Page {currentPage} of {pageCount}</span>
-        <button type="button" onClick={() => setPage(currentPage + 1)} disabled={currentPage === pageCount} aria-label="Next page" title="Next page"><ArrowRight size={18} /></button>
-      </nav>}
     </div>
   );
 }
