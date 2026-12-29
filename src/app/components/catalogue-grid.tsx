@@ -177,7 +177,7 @@ export default function CatalogueGrid({ products }: { products: Product[] }) {
       {visibleProducts.length ? (
         <div className="product-grid catalogue-product-grid" key={`${currentPage}-${term}`}>
           {visibleProducts.map((product, index) => (
-            <article className="product-card catalogue-card" key={`${product.id}-${index}`} tabIndex={0} role="button" aria-haspopup="dialog" onClick={(event) => openModal(product, event.currentTarget)} onKeyDown={(event) => { if (event.key === "Enter" || event.key === " ") { event.preventDefault(); openModal(product, event.currentTarget); } }}>
+            <article className="product-card catalogue-card" key={`${product.id}-${index}`} onClick={(event) => openModal(product, event.currentTarget)}>
               <div className="product-image"><Image src={product.image} alt={product.name} width={600} height={600} sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 240px" quality={82} loading={index < 4 ? "eager" : "lazy"} decoding="async" /></div>
               <div className="product-info">
                 <h2>{product.name}</h2>
