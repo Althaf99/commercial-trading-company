@@ -220,6 +220,7 @@ export default function CatalogueGrid({ products }: { products: Product[] }) {
           </div>
         </section>
       </div>}
+      {pageCount > 1 && <nav className="pagination" aria-label="Product pages"><button type="button" onClick={() => setPage(currentPage - 1)} disabled={currentPage === 1} aria-label="Previous page" title="Previous page"><ArrowLeft size={18} /></button><span aria-live="polite">Page {currentPage} of {pageCount}</span><button type="button" onClick={() => setPage(currentPage + 1)} disabled={currentPage === pageCount} aria-label="Next page" title="Next page"><ArrowRight size={18} /></button></nav>}
     </div>
   );
 }
