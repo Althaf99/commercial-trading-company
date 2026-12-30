@@ -66,3 +66,59 @@ footer { background: #202020; color: #dedede; }
   .brand-logo-header { width: 148px; height: 59px; }
   .brand-logo-footer { width: 205px; height: 137px; }
 }
+
+@media (max-width: 650px) {
+  .topbar-inner {
+    height: auto;
+    min-height: 48px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    padding: 6px 0;
+  }
+  .topbar-inner > .topbar-right,
+  .topbar-inner > span:first-child {
+    display: none;
+  }
+  .topbar-inner a {
+    justify-content: center;
+    line-height: 1.25;
+  }
+}
+
+.home-catalogue {
+  border-top: 0;
+  padding-top: 64px;
+}
+.home-catalogue .catalogue-title {
+  margin-top: 28px;
+  margin-bottom: 28px;
+}
+.catalogue-toolbar {
+  border-top: 0;
+  border-bottom: 0;
+  margin-bottom: 24px;
+}
+.category-filter {
+  margin-top: 0;
+}
+
+@media (max-width: 650px) {
+  .home-catalogue { padding-top: 48px; }
+  .home-catalogue .catalogue-title { margin-top: 20px; margin-bottom: 20px; }
+  .catalogue-toolbar { margin-bottom: 18px; }
+}
+
+footer,
+.topbar {
+  color: #f7f7f7;
+}
+footer a,
+.topbar a {
+  color: #f7f7f7;
+}
+footer a:hover,
+.topbar a:hover {
+  color: #ff8a8d;
+}
