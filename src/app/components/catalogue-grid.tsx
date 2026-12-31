@@ -1,6 +1,6 @@
 "use client";
 
-import Image from "next/image";
+// import Image from "next/image";
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { ArrowLeft, ArrowRight, MessageCircle, Minus, PackageCheck, Plus, Search, ShoppingBag, Trash2, X } from "lucide-react";
 import type { Product } from "@/lib/products";
@@ -178,9 +178,13 @@ export default function CatalogueGrid({ products }: { products: Product[] }) {
         <div className="product-grid catalogue-product-grid" key={`${currentPage}-${term}`}>
           {visibleProducts.map((product, index) => (
             <article className="product-card catalogue-card" key={`${product.id}-${index}`} onClick={(event) => openModal(product, event.currentTarget)}>
+              {/* Product photos will be re-enabled once the correct images are ready.
               <div className="product-image"><Image src={product.image} alt={product.name} width={600} height={600} sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 240px" quality={82} loading={index < 4 ? "eager" : "lazy"} decoding="async" /></div>
+              */}
               <div className="product-info">
                 <h2>{product.name}</h2>
+                {product.description && <p className="product-description">{product.description}</p>}
+                {product.specifications && <p className="specifications"><strong>Specifications:</strong> {product.specifications}</p>}
                 {(!product.sizes || product.sizes.length === 0) && product.price && <p className="product-price">LKR {product.price} /-</p>}
                 {product.sizes?.length === 1 && <p className="product-price">LKR {product.sizes[0].price} /-</p>}
                 <button className="product-details-link" type="button" onClick={(event) => { event.stopPropagation(); openModal(product, event.currentTarget.closest('.catalogue-card') as HTMLElement); }} aria-haspopup="dialog">View details <ArrowRight size={16} aria-hidden="true" /></button>
@@ -195,7 +199,9 @@ export default function CatalogueGrid({ products }: { products: Product[] }) {
         <section ref={productDialogRef} className="product-modal" role="dialog" aria-modal="true" aria-labelledby="product-modal-title">
           <button ref={closeButtonRef} className="modal-close" type="button" onClick={closeModal} aria-label="Close product details"><X size={20} /></button>
           <div className="modal-layout">
+            {/* Product photos will be re-enabled once the correct images are ready.
             <div className="modal-image"><Image src={selectedProduct.image} alt={selectedProduct.name} width={900} height={900} sizes="(max-width: 760px) 90vw, 420px" quality={82} loading="lazy" decoding="async" /></div>
+            */}
             <div className="modal-details">
               <p className="modal-kicker">Commercial Trading</p>
               <h2 id="product-modal-title">{selectedProduct.name}</h2>

@@ -69,21 +69,30 @@ footer { background: #202020; color: #dedede; }
 
 @media (max-width: 650px) {
   .topbar-inner {
-    height: auto;
-    min-height: 48px;
-    flex-direction: column;
+    height: 38px;
+    min-height: 38px;
+    flex-direction: row;
+    flex-wrap: nowrap;
     align-items: center;
     justify-content: center;
-    gap: 4px;
-    padding: 6px 0;
+    gap: 14px;
+    padding: 0;
   }
   .topbar-inner > .topbar-right,
   .topbar-inner > span:first-child {
     display: none;
   }
   .topbar-inner a {
+    min-width: 0;
     justify-content: center;
-    line-height: 1.25;
+    gap: 5px;
+    font-size: 9px;
+    line-height: 38px;
+    white-space: nowrap;
+  }
+  .topbar-inner a + a {
+    padding-left: 14px;
+    border-left: 1px solid rgba(255, 255, 255, .18);
   }
 }
 

@@ -23,5 +23,5 @@ export function getWhatsAppOrderUrl(items: CartItem[]): string {
   const lines = items.map((item, index) => `${index + 1}. ${item.name}${item.size ? ` (${item.size})` : ""} - ${item.quantity} x LKR ${formatPrice(item.price)} = LKR ${formatPrice(item.price * item.quantity)}`);
   const total = items.reduce((sum, item) => sum + item.price * item.quantity, 0);
   const message = ["Hello, I would like to order:", "", ...lines, "", `Estimated subtotal: LKR ${formatPrice(total)}`, "Please confirm availability, delivery and final price."].join("\n");
-  return `https://wa.me/94769767629?text=${encodeURIComponent(message)}`;
+  return `https://wa.me/94777395600?text=${encodeURIComponent(message)}`;
 }
